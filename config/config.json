@@ -1,0 +1,12 @@
+{
+  "server": {
+    "write_timeout": "15s",
+    "read_timeout": "15s",
+    "server_address": 8080
+  },
+  "postgres": {
+    "dsn": "postgresql://user:passw0rd@db:5432/user?sslmode=disable",
+    "pool_size": 10,
+    "encoding": "utf8"
+  }
+}

@@ -1,0 +1,45 @@
+#### Create
+POST {{HOST}}/user/create
+Content-Type: application/json
+Authorization: Bearer {{TOKEN}}
+
+{
+  "name": "Ivan",
+  "email": "ivan@email.ru"
+}
+
+### Get
+POST {{HOST}}/user/id
+Content-Type: application/json
+Authorization: Bearer {{TOKEN}}
+
+{
+  "id": "01984d0a-df3c-7c26-b657-5e5b4be62c41"
+}
+
+### List
+POST {{HOST}}/user/list
+Content-Type: application/json
+Authorization: Bearer {{TOKEN}}
+
+{}
+
+### Update
+POST {{HOST}}/user/update
+Content-Type: application/json
+Authorization: Bearer {{TOKEN}}
+
+{
+  "id": "01984d0a-df3c-7c26-b657-5e5b4be62c41",
+  "name": "Petr",
+  "email": "petr@email.ru"
+}
+
+### Delete
+POST {{HOST}}/user/delete
+Content-Type: application/json
+Authorization: Bearer {{TOKEN}}
+
+{
+  "id": "01984cfc-1be4-7102-a653-6ce0caf4e4ec"
+}
